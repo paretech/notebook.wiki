@@ -13,6 +13,8 @@ Inspired by notes from "The Art of Electronics - 3rd Edition"
 7. The system shall use color convention of white to indicate neutral \(N\).
 8. The system shall use color convention of green to indicate ground \(or "protective earth" \(PE\)\).
 9. The system shall insulate all line-voltage connections using heat-shrink tubing. 
+10. The system shall tolerate AC supply voltages as low as 105V RMS without increased ripple on output terminals.
+11. The system shall have a DC ripple voltage not to exceed TBD at output terminals.
 
 
 
