@@ -12,6 +12,7 @@ Inspired by notes from "The Art of Electronics - 3rd Edition"
 6. The system shall use color convention of black to indicate "hot" \(or "line"\(L\)\).
 7. The system shall use color convention of white to indicate neutral \(N\).
 8. The system shall use color convention of green to indicate ground \(or "protective earth" \(PE\)\).
+9. The system shall insulate all line-voltage connections using heat-shrink tubing. 
 
 
 
