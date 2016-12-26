@@ -9,9 +9,9 @@ Inspired by notes from "The Art of Electronics - 3rd Edition"
 3. The system shall use a slow burn fuse.
 4. The system shall use a fuse that is rated for at least 50% higher than the the actual RMS line current.
 5. The system shall ground the AC line to the instrument case.
-6. The system shall use color convention of black to indicate "hot" \(or "line"\).
-7. The system shall use color convention of white to indicate neutral.
-8. The system shall use color convention of green to indicate ground \(or "protective earth"\).
+6. The system shall use color convention of black to indicate "hot" \(or "line"\(L\)\).
+7. The system shall use color convention of white to indicate neutral \(N\).
+8. The system shall use color convention of green to indicate ground \(or "protective earth" \(PE\)\).
 
 
 
